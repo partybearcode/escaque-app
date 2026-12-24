@@ -1,11 +1,9 @@
-Escaque 1.4.1 para Android 7 o superior. Se instala encima de la anterior y conserva tus datos.
+Escaque 1.5.0 para Android 7 o superior. Se instala encima de la anterior y conserva tus datos.
 
 Novedades:
 
-- El Chessnut Move coloca las piezas solo al abrir un puzzle, una partida, un examen, una lección o la contrarreloj, y empieza a moverlas enseguida.
-- La batería del tablero se ve en todas las páginas y la de cada pieza en Tablero Chessnut, junto a la versión del firmware.
-- El tablero sigue conectado al cambiar de página y, si se corta la conexión, vuelve solo.
+- Opción «Quien juega, en mi lado» en Tablero Chessnut. Te sientas siempre en el lado de las blancas y, si juegan negras, el Chessnut Move coloca las piezas giradas para que las tengas delante.
 
 El código, con licencia GPL-3.0, se descarga en https://escaque-pro.web.app/codigo
 
-SHA-256 del APK: `1e5ad955958632501c58e95d0954c6f8461249dd286240695dac990106acf7d1`
+SHA-256 del APK: `6a4fc1733a4a20b6d31f617f73a8c2c29e6640d3b1e7ead57fee842a3bdbaf29`
