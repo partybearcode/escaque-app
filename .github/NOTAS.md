@@ -1,9 +1,9 @@
-Escaque 1.5.0 para Android 7 o superior. Se instala encima de la anterior y conserva tus datos.
+Escaque 1.5.1 para Android 7 o superior. Se instala encima de la anterior y conserva tus datos.
 
 Novedades:
 
-- Opción «Quien juega, en mi lado» en Tablero Chessnut. Te sientas siempre en el lado de las blancas y, si juegan negras, el Chessnut Move coloca las piezas giradas para que las tengas delante.
+- Conexión renovada con el servidor. Instala esta versión para seguir entrando con tu cuenta y sincronizando, porque las anteriores dejarán de hacerlo.
 
 El código, con licencia GPL-3.0, se descarga en https://escaque-pro.web.app/codigo
 
-SHA-256 del APK: `6a4fc1733a4a20b6d31f617f73a8c2c29e6640d3b1e7ead57fee842a3bdbaf29`
+SHA-256 del APK: `563301a9b88d0fb74e97f8a58df544f7c8fd763dccd7fef2340ae1a3584bbd7e`
