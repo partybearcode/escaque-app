@@ -1,0 +1,21 @@
+name: Publicar APK
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Crear la versión y retirar las anteriores
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          NUEVA="v$(cat .github/VERSION)"
+          gh release delete "$NUEVA" --yes --cleanup-tag || true
+          gh release create "$NUEVA" escaque.apk --target main --title "Escaque $(cat .github/VERSION)" --notes-file .github/NOTAS.md --latest
+          gh release list --limit 100 --json tagName --jq '.[].tagName' | while read -r VERSION; do
+            if [ "$VERSION" != "$NUEVA" ]; then gh release delete "$VERSION" --yes --cleanup-tag; fi
+          done
