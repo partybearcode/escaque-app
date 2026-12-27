@@ -1,10 +1,12 @@
-Escaque 1.8.0 para Android 7 o superior. Se instala encima de la anterior y conserva tus datos.
+Escaque 1.9.0 para Android 7 o superior. Se instala encima de la anterior y conserva tus datos.
 
 Novedades:
 
-- Cada colección o libro se apunta en su propia tarea de DiantelChess. Tú eliges la tarea o, si activas Tareas automáticas en Ajustes, Escaque la busca por el nombre y la crea si ninguna se parece.
-- También puedes elegirla desde el menú de cada colección.
+- El Chessnut Move ya no se queda parado: sigue sin la pieza que no tiene batería, te dice cuál es y se recupera solo.
+- Juega de noche en silencio con la pantalla apagada: las luces del tablero dicen si aciertas o fallas.
+- En sparring pasas a la siguiente posición cuando quieras.
+- Conecta el tablero con un toque y abre Ajustes desde cualquier pantalla.
 
 El código, con licencia GPL-3.0, se descarga en https://escaque-pro.web.app/codigo
 
-SHA-256 del APK: `92abdf5424d38cef67124832741f202b18816599297c97a8e43d38d8cf252cac`
+SHA-256 del APK: `2352727cfce7faad6198989507318af5556bf6321736bc41f19a22f6ba59810f`
